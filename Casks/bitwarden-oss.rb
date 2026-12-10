@@ -1,10 +1,10 @@
 cask "bitwarden-oss" do
   url_end = on_system_conditional macos: "universal.dmg", linux: "x86_64.AppImage"
 
-  version "2026.11.0"
-  sha256 arm:          "25880613506deb2b3df4b1997746b687e9e826d0c6a8df4745429ab55f79b18e",
-         intel:        "25880613506deb2b3df4b1997746b687e9e826d0c6a8df4745429ab55f79b18e",
-         x86_64_linux: "a3a26a08d74577310d499c739026ebfb60864570d5be18d1aecdf43f4127bad2"
+  version "2026.11.1"
+  sha256 arm:          "4013b1d61d132b308fd465c87a049f243c761f54971656e8df2976a7b9288d61",
+         intel:        "4013b1d61d132b308fd465c87a049f243c761f54971656e8df2976a7b9288d61",
+         x86_64_linux: "14092682b55cea6deddcf1b6fe5809d1e6c106aca90134aa236537bea2135bb0"
 
   on_macos do
     depends_on macos: :monterey
